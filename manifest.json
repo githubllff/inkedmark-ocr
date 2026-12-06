@@ -1,0 +1,13 @@
+{
+  "id": "inkedmark-ocr",
+  "name": "InkedMark OCR (MyScript + Google Vision)",
+  "version": "1.5.3-ocr.1",
+  "minAppVersion": "1.7.2",
+  "description": "Fork of InkedMark with added MyScript stroke recognition and Google Cloud Vision OCR providers (based on Khattat integration).",
+  "author": "Liqpil (forked locally)",
+  "authorUrl": "https://liqpil.com",
+  "isDesktopOnly": false,
+  "fundingUrl": {
+    "Ko-fi": "https://ko-fi.com/inkedmark"
+  }
+}
